@@ -3,7 +3,11 @@
 
 # Smart Fridge
 
-Supplementary UI for https://github.com/josephchay/smart-fridge-model-training (work also taken from online)
+Supplementary UI for experimentations for https://github.com/josephchay/smart-fridge-model-training (work also taken from online) but not working complementarily with the application, only for a mere "show-off" demonstration.
+
+Almost everything, especially the backend connections do not work. Project was cheated on and lies told to my professor and groupmates for score-gains. -- Admittance
+
+Attached `G52GRP Final Group Report` is the submitted report; inaccurate for any competence to documenting the project or actual purpose functionality in real society.
 
 ## Getting Started
 
