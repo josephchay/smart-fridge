@@ -1,4 +1,9 @@
+> [!CAUTION]
+> University Nottingham Malaysia SEGP (Software Engineering Group Project) done without faith, without love, or understanding. Work attributed to online sources, except for some Flutter front-end features (with help of AI)
+
 # Smart Fridge
+
+Supplementary UI for https://github.com/josephchay/smart-fridge-model-training (work also taken from online)
 
 ## Getting Started
 
