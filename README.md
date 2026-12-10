@@ -3,6 +3,8 @@
 
 # Smart Fridge
 
+Predecessor (initial earlier works): https://github.com/josephchay/smart-fridge-old/tree/develop
+
 Supplementary UI for experimentations for https://github.com/josephchay/smart-fridge-model-training (work also taken from online) but not working complementarily with the application, only for a mere "show-off" demonstration.
 
 Almost everything, especially the backend connections do not work. Project was cheated on and lies told to my professor and groupmates for score-gains. -- Admittance
@@ -40,31 +42,28 @@ Ensure that you have the following versions installed:
 
 ## Installation
 
-1. **Clone the repo**
+Clone the repo
+```bash
+git clone https://github.com/josephchay/smart-fridge.git
+```
 
-   ```bash
-   git clone https://github.com/josephchay/smart-fridge.git
-   ```
+Navigate to the project directory
+```bash
+cd application/
+```
 
-2. **Navigate to the project directory**
+Connect to a mobile device via USB cable or Bluetooth, with Developer Debugging Mode enabled.
 
-   ```bash
-   cd application/
-   ```
+Install dependencies
 
-3. **Connect to a mobile device** via USB cable or Bluetooth with **Developer Debugging Mode** enabled.
+```bash
+flutter pub get
+```
 
-4. **Install dependencies**
-
-   ```bash
-   flutter pub get
-   ```
-
-5. **Run the app**
-
-   ```bash
-   flutter run
-   ```
+Run the app
+```bash
+flutter run
+```
 
 ## Running Tests
 
