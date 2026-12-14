@@ -1,5 +1,5 @@
 > [!CAUTION]
-> University Nottingham Malaysia SEGP (Software Engineering Group Project) done without faith, without love, or understanding. Work attributed to online sources, except for some Flutter front-end features (with help of AI)
+> University Nottingham Malaysia SEGP (Software Engineering Group Project) work attributed to online sources, excluding few Flutter front-end features
 
 # Smart Fridge
 
@@ -7,17 +7,15 @@ Predecessor (initial earlier works): https://github.com/josephchay/smart-fridge-
 
 Supplementary UI for experimentations for https://github.com/josephchay/smart-fridge-model-training (work also taken from online) but not working complementarily with the application, only for a mere "show-off" demonstration.
 
-Almost everything, especially the backend connections do not work. Project was cheated on and lies told to my professor and groupmates for score-gains. -- Admittance
+Mostly, especially backend connections remain as mockups and placeholders.
 
-Attached `G52GRP Final Group Report` is the submitted report; inaccurate for any competence to documenting the project or actual purpose functionality in real society.
+Documentation report `G52GRP Final Group Report` remained insubstantial for any competence relating to actual work for field contributions.
 
 ## Getting Started
 
 These instructions will help you get a copy of the project up and running on your local machine for development and testing purposes.
 
-## Sample Screens
-
-### Onboarding Pages
+### Sample Screens
 
 ![Onboarding Pages](https://github.com/user-attachments/assets/2c881b18-1924-4ad0-bd23-b005092d7950)
 
